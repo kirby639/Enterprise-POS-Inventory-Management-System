@@ -1,8 +1,8 @@
 USE master;
 GO
-IF DB_ID(N'PosDB') IS NULL CREATE DATABASE PosDB;
+IF DB_ID(N'almodiel') IS NULL CREATE DATABASE almodiel;
 GO
-USE PosDB;
+USE almodiel;
 GO
 SET QUOTED_IDENTIFIER ON;
 SET ANSI_NULLS ON;
@@ -123,7 +123,7 @@ CREATE INDEX IX_InventoryLog_Product ON dbo.InventoryLog(ProductId, CreatedAt DE
 GO
 
 /* ---------- Stored Procedures ---------- */
-USE PosDB;
+USE almodiel;
 GO
 SET QUOTED_IDENTIFIER ON;
 SET ANSI_NULLS ON;
@@ -336,7 +336,7 @@ END
 GO
 
 /* ---------- Seed Data ---------- */
-USE PosDB;
+USE almodiel;
 GO
 SET QUOTED_IDENTIFIER ON;
 GO
